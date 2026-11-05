@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f8fa;
+  --surface: #ffffff;
+  --foreground: #14181f;
+  --muted: #5b6472;
+  --border: #dde1e7;
+  --brand: #0f5c8c;
+  --brand-contrast: #ffffff;
+  --risk-low: #2f855a;
+  --risk-medium: #b7791f;
+  --risk-high: #c05621;
+  --risk-critical: #c53030;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0d1117;
+    --surface: #161b22;
+    --foreground: #e6edf3;
+    --muted: #9aa4b2;
+    --border: #2d333b;
+    --brand: #4aa3df;
+    --brand-contrast: #0d1117;
+    --risk-low: #48bb78;
+    --risk-medium: #ecc94b;
+    --risk-high: #ed8936;
+    --risk-critical: #fc8181;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-brand: var(--brand);
+  --color-brand-contrast: var(--brand-contrast);
+  --color-risk-low: var(--risk-low);
+  --color-risk-medium: var(--risk-medium);
+  --color-risk-high: var(--risk-high);
+  --color-risk-critical: var(--risk-critical);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+/* Reports are delivered as PDF via the browser's print dialog: hide app chrome. */
+@media print {
+  :root {
+    --background: #ffffff;
+    --surface: #ffffff;
+    --foreground: #000000;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-break {
+    break-before: page;
+  }
+  body {
+    font-size: 11pt;
+  }
+}
