@@ -1,3 +1,5 @@
+> 🇬🇧 English · 🇪🇸 [Español](process-playbook.es.md)
+
 # DSAMM Process Playbook
 
 A step-by-step guide to running the staged service. No data-science background is needed for Stages 1–2.

@@ -1,3 +1,5 @@
+> 🇬🇧 English · 🇪🇸 [Español](architecture.es.md)
+
 # Architecture & Cost
 
 ```

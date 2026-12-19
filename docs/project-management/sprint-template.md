@@ -1,3 +1,5 @@
+> 🇬🇧 English · 🇪🇸 [Español](sprint-template.es.md)
+
 # Sprint N — YYYY-MM-DD → YYYY-MM-DD
 
 **Sprint goal:**
