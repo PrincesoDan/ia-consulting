@@ -1,3 +1,5 @@
+> 🇬🇧 English · 🇪🇸 [Español](scoring-model.es.md)
+
 # DSAMM Scoring Model
 
 Implemented in `src/lib/dsamm/scoring.ts`; all tunable constants are in the `SCORING` object. Tested in

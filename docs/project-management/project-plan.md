@@ -1,3 +1,5 @@
+> 🇬🇧 English · 🇪🇸 [Español](project-plan.es.md)
+
 # Project Plan — DSAMM (ERA 1)
 
 | Item | Content |
